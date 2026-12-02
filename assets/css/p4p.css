@@ -683,3 +683,5 @@ a.strip--nogi,a.strip--mma{color:#fff}
 .story__b p{margin:0 0 14px;font-size:16px;line-height:1.6;color:var(--soft)}
 @media (min-width:1080px){.bardia{align-items:start}.bardia__ph{position:sticky;top:calc(var(--hd) + 40px)}}
 .coach__ph.coach__ph--wide{aspect-ratio:1312/1152}.bardia__ph img{aspect-ratio:1312/1152!important}
+/* kein feiner Strich unter der Leiste */
+.hd{border-bottom:0!important}

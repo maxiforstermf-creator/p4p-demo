@@ -179,7 +179,7 @@ var TAGE_LANG = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Fre
       form.querySelectorAll('.step, #b-submit, .fine').forEach(function (el) { el.hidden = true; });
       status.textContent = '';
       var KURSNAME = { 'Kinder': 'Kindertraining' }; var at = chosen.at;
-      document.getElementById('done-text').textContent = (KURSNAME[data.kurs] || data.kurs) + ' am ' + TAGE_LANG[at.getDay()] + ', ' + at.getDate() + '.' + (at.getMonth() + 1) + '., um ' + chosen.p.zeit + ' Uhr. Wir melden uns per E-Mail unter ' + data.email + '. Adresse: Ramsbergstraße 19, Augsburg – bring Sportkleidung ohne Reißverschlüsse, Wasser, Badelatschen sowie Handy (MAAT-App), Ausweis und Bankkarte mit.';
+      document.getElementById('done-text').textContent = (KURSNAME[data.kurs] || data.kurs) + ' am ' + TAGE_LANG[at.getDay()] + ', ' + at.getDate() + '.' + (at.getMonth() + 1) + '., um ' + chosen.p.zeit + ' Uhr. Die Bestätigung mit Adresse und Mitbring-Liste ist an ' + data.email + ' unterwegs. Bis bald auf der Matte!';
       var d = document.getElementById('done'); d.style.display = 'block'; d.focus();
     }
     if (!N8N_WEBHOOK_URL) { done(); return; }
