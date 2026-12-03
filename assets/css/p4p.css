@@ -745,3 +745,7 @@ a.strip--nogi,a.strip--mma{color:#fff}
 .wk::before,.wk::after{top:0}
 .pics-home{padding-bottom:0!important}
 .pics-home .gal,.pics-home .gal__rows{padding-bottom:0;margin-bottom:0}
+/* Galerie: Fotos ganz zeigen, nichts abschneiden */
+@media (min-width:900px){.pics-home .gal figure{max-height:none}}
+@media (min-width:900px){.pics-home .gal__rows{max-width:1040px}}
+@media (min-width:900px){.pics-home>.wrap{max-width:1040px;padding-left:var(--pad);padding-right:var(--pad);margin-left:auto;margin-right:auto}}
