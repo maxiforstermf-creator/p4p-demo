@@ -708,3 +708,5 @@ a.strip--nogi,a.strip--mma{color:#fff}
 .wk__g>div:first-child>.days{grid-column:2;grid-row:1/span 3;margin-top:0}
 .wk__g>div:first-child>.legend{align-self:end;max-width:34ch}
 }
+/* Nichts scrollt mit: keine mitlaufenden Bilder oder Spalten */
+.wk__ph,.bardia__ph,.bk__side{position:static!important;top:auto!important}
