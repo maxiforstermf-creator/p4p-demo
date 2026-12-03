@@ -820,3 +820,8 @@ a.strip--nogi,a.strip--mma{color:#fff}
 .team--in figure img{border-radius:2px}
 .team--in .tp{left:16px!important;bottom:-22px}
 @media (min-width:1080px){.team--in{margin:48px 0 96px}.team--in .tp{left:28px!important;bottom:-26px}}
+/* Header-Button im gleichen Klebeband-Stil wie die anderen Probetraining-Buttons */
+.hd__cta.tp--hd{font:400 17px/1 Marker;letter-spacing:.01em;text-transform:none;border:0;padding:11px 18px 9px;background:var(--y);color:var(--ink);transform:rotate(-2deg)}
+.hd__cta.tp--hd:hover{background:var(--y);transform:rotate(0) translateY(-1px)}
+@media (max-width:430px){.hd__cta.tp--hd{font-size:15px;padding:10px 14px 8px}}
+@media (min-width:1080px){.hd__cta.tp--hd{font-size:19px;padding:12px 20px 10px}}
