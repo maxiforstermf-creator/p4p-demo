@@ -692,3 +692,7 @@ a.strip--nogi,a.strip--mma{color:#fff}
 .hero .poster{font-size:clamp(84px,min(13vw,18.5svh),230px)}
 }
 @media (min-width:700px) and (max-width:1079px){.coach--lead{margin-bottom:28px}}
+/* Probetraining-Knopf in der Leiste: gelb gefüllt, klar der wichtigste Knopf */
+.hd__cta{background:var(--y);color:var(--ink);border:1.5px solid var(--y);transition:background .2s,border-color .2s,transform .2s}
+.hd__cta:hover{background:#ffd84d;border-color:#ffd84d;color:var(--ink)}
+.hd__cta:focus-visible{outline:2px solid var(--paper);outline-offset:3px}
