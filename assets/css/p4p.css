@@ -829,3 +829,18 @@ a.strip--nogi,a.strip--mma{color:#fff}
 .hero__ph--show .hs img{will-change:auto}
 .hero--off .hero__ph--show .hs,.hero--off .hero__ph--show .hs img{animation-play-state:paused}
 .bfs{filter:drop-shadow(0 4px 5px rgba(0,0,0,.3))}
+/* Team-Seite: Gruppenfoto als breites Band unter der Überschrift statt kleinem Quadrat */
+.ph--team .ph__g{grid-template-columns:minmax(0,1fr)!important;align-items:start;gap:32px}
+.ph--team .ph__txt{padding-bottom:0!important}
+.ph--team .ph__img--team{margin:0 calc(-1 * var(--pad)) 0}
+.ph--team .ph__img--team img{width:100%;height:auto;aspect-ratio:1120/570;max-height:none!important;object-fit:cover;display:block}
+@media (min-width:900px){
+  .ph--team .ph__txt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);column-gap:56px;align-items:end}
+  .ph--team .ph__txt>.crumb,.ph--team .ph__txt>.poster{grid-column:1}
+  .ph--team .ph__txt>.p,.ph--team .ph__txt>.row{grid-column:2}
+  .ph--team .ph__txt>.p{grid-row:2;align-self:end;margin-bottom:18px}
+  .ph--team .ph__txt>.row{grid-row:3;margin-top:0}
+  .ph--team .ph__img--team{margin:8px auto 0;max-width:1120px;width:100%}
+  .ph--team{padding-bottom:0}
+}
+@media (min-width:900px){.ph--team .ph__img--team{max-width:none;margin:8px 0 0}}
