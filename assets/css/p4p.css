@@ -805,3 +805,11 @@ a.strip--nogi,a.strip--mma{color:#fff}
 @media (max-width:389px){.wk__g{padding-right:40px!important}}
 @media (max-width:429px){.wk .strip small{font-size:10.5px}.wk .strip{gap:6px;padding-left:11px;padding-right:11px}}
 @media (min-width:390px) and (max-width:429px){.wk__g{padding-left:46px!important;padding-right:42px!important}.wk .day{grid-template-columns:40px minmax(0,1fr);gap:6px}}
+/* Gürtel als gezeichnete SVG-Linie */
+.bf.bf--svg>i,.bf.bf--svg>.bf__knot{display:none}
+.bfs{position:absolute;left:0;top:0;overflow:visible;filter:drop-shadow(0 5px 6px rgba(0,0,0,.28)) drop-shadow(0 1px 1px rgba(0,0,0,.35))}
+/* Knoten sitzt unten: Platz für die Gürtelenden */
+.wk{margin-bottom:110px!important}
+@media (min-width:700px){.wk{margin-bottom:150px!important}}
+@media (min-width:1080px){.wk{margin-bottom:180px!important}}
+@media (min-width:1080px) and (max-width:1279px){.bf{inset:0 30px}}
