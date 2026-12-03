@@ -825,3 +825,7 @@ a.strip--nogi,a.strip--mma{color:#fff}
 .hd__cta.tp--hd:hover{background:var(--y);transform:rotate(0) translateY(-1px)}
 @media (max-width:430px){.hd__cta.tp--hd{font-size:15px;padding:10px 14px 8px}}
 @media (min-width:1080px){.hd__cta.tp--hd{font-size:19px;padding:12px 20px 10px}}
+/* Performance Handy: Hero-Animation nur, solange sichtbar; keine Dauer-Ebenen; Gürtel-Schatten leichter */
+.hero__ph--show .hs img{will-change:auto}
+.hero--off .hero__ph--show .hs,.hero--off .hero__ph--show .hs img{animation-play-state:paused}
+.bfs{filter:drop-shadow(0 4px 5px rgba(0,0,0,.3))}

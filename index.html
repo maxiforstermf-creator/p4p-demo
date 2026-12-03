@@ -17,8 +17,9 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/permanent-marker-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" type="image/webp" imagesrcset="assets/pic/mma-6-bw-480.webp 480w, assets/pic/mma-6-bw-800.webp 800w, assets/pic/mma-6-bw-1080.webp 1080w" imagesizes="(min-width: 1080px) 48vw, 100vw" fetchpriority="high">
-<link rel="stylesheet" href="assets/css/p4p.css?v=72">
+<link rel="stylesheet" href="assets/css/p4p.css?v=73">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SportsActivityLocation", "@id": "https://augsburgmma.com/#gym", "name": "Pound for Pound Augsburg", "alternateName": "P4P Augsburg", "description": "Kampfsport-Gym für Brazilian Jiu-Jitsu (Gi und No-Gi), MMA und Kindertraining in Augsburg.", "url": "https://augsburgmma.com/", "image": "https://augsburgmma.com/assets/img/og-image.jpg", "logo": "https://augsburgmma.com/assets/img/logo.png", "address": {"@type": "PostalAddress", "streetAddress": "Ramsbergstraße 19", "postalCode": "86156", "addressLocality": "Augsburg", "addressCountry": "DE"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Monday", "opens": "18:00", "closes": "20:15"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Tuesday", "opens": "17:00", "closes": "20:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Wednesday", "opens": "07:00", "closes": "08:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Wednesday", "opens": "18:00", "closes": "20:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Thursday", "opens": "17:00", "closes": "20:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Friday", "opens": "18:00", "closes": "20:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Saturday", "opens": "11:00", "closes": "12:30"}], "sameAs": ["https://www.instagram.com/p4paugsburg/", "https://www.facebook.com/P4paugsburg"], "founder": {"@type": "Person", "name": "Bardia"}, "foundingDate": "2022"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Brauche ich Vorerfahrung?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Du startest bei den Grundlagen, Fitness kommt mit dem Training."}}, {"@type": "Question", "name": "Ist Jiu-Jitsu gefährlich?", "acceptedAnswer": {"@type": "Answer", "text": "Trainiert wird kontrolliert und mit Rücksicht. Wer abklopft, wird sofort losgelassen."}}, {"@type": "Question", "name": "Wie buche ich als Mitglied meine Kurse?", "acceptedAnswer": {"@type": "Answer", "text": "Über die MAAT-App: Gym „Pound For Pound – Augsburg“ auswählen, Kurs antippen, „Kurs buchen“. Beim ersten Besuch tragen Bardia oder Simon dich vor Ort in die App ein."}}, {"@type": "Question", "name": "Ab welchem Alter können Kinder mitmachen?", "acceptedAnswer": {"@type": "Answer", "text": "Gib beim Anfragen das Alter deines Kindes an – Bardia sagt dir, ob und wie dein Kind einsteigen kann."}}, {"@type": "Question", "name": "Was kostet die Mitgliedschaft?", "acceptedAnswer": {"@type": "Answer", "text": "Das besprechen wir nach deinen Probetrainings, je nachdem wie oft du trainieren willst."}}]}]}</script>
 </head>
 <body class="">
@@ -172,17 +173,8 @@
     var vw = innerWidth, bw = vw < 700 ? 13 : vw < 1080 ? 19 : 24, ov = bw * .6;
     var old = bf.querySelector('.bfs'); if (old) old.remove();
     var defs = el('defs', {}), g = el('g', {});
-    var fid = 'bff' + (++uid);
-    /* feine Stoffstruktur + weicher Schatten unter jedem Stück */
-    defs.appendChild(el('filter', { id: fid, x: '-10%', y: '-10%', width: '120%', height: '140%' }, [
-      el('feTurbulence', { type: 'fractalNoise', baseFrequency: '.95', numOctaves: 2, seed: 7, result: 'n' }),
-      el('feColorMatrix', { in: 'n', type: 'matrix', values: '0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 -.12', result: 'nw' }),
-      el('feComposite', { in: 'nw', in2: 'SourceGraphic', operator: 'in', result: 'tex' }),
-      el('feDropShadow', { in: 'SourceGraphic', dx: 0, dy: bw * .18, stdDeviation: bw * .22, 'flood-color': '#000', 'flood-opacity': .32, result: 'sh' }),
-      el('feMerge', {}, [el('feMergeNode', { in: 'sh' }), el('feMergeNode', { in: 'SourceGraphic' }), el('feMergeNode', { in: 'tex' })])
-    ]));
-    var svg = el('svg', { class: 'bfs', width: W, height: H, viewBox: '0 0 ' + W + ' ' + H, 'aria-hidden': 'true', focusable: 'false' }, [defs, g]);
-    function piece(p, q, w, opt) { var pg = el('g', { filter: 'url(#' + fid + ')' }); g.appendChild(pg); strip(pg, defs, p, q, w, opt); return pg; }
+        var svg = el('svg', { class: 'bfs', width: W, height: H, viewBox: '0 0 ' + W + ' ' + H, 'aria-hidden': 'true', focusable: 'false' }, [defs, g]);
+    function piece(p, q, w, opt) { var pg = el('g', {}); g.appendChild(pg); strip(pg, defs, p, q, w, opt); return pg; }
     var c = bw / 2;
     /* vier Stücke, leicht schief, an den Ecken übereinander gelegt */
     piece([c + 2, -ov], [c - 1, H + ov * .7], bw, { light: 1, ends: 1 });          /* links */
@@ -195,7 +187,7 @@
     piece(P(-6, 8), P(-46, 112), bw, { light: 1, ends: 1 });
     piece(P(6, 8), P(40, 124), bw, { rank: [.52, .86], ends: 1 });
     var body = [P(-28, -24), P(27, -26), P(31, 21), P(-27, 26)];
-    var bid = 'bfk' + (++uid), kgp = el('g', { filter: 'url(#' + fid + ')' }); g.appendChild(kgp);
+    var bid = 'bfk' + (++uid), kgp = el('g', {}); g.appendChild(kgp);
     defs.appendChild(el('clipPath', { id: bid }, [el('polygon', { points: pts(body) })]));
     var bg = el('linearGradient', { id: bid + 'g', x1: 0, y1: 0, x2: 0, y2: 1 });
     [[0, '#33332f'], [.45, '#181817'], [1, '#090909']].forEach(function (x) { bg.appendChild(el('stop', { offset: x[0], 'stop-color': x[1] })); });
@@ -297,7 +289,7 @@
 <footer class="ft dark">
   <div class="wrap">
     <div class="ft__g">
-      <div class="ft__brand"><img src="assets/img/logo.png" alt="Logo Pound for Pound Augsburg" width="84" height="84"><p>Kampfsport-Gym für BJJ, No-Gi, MMA und Kindertraining in Augsburg.</p></div>
+      <div class="ft__brand"><img src="assets/pic/logo-224.webp" alt="Logo Pound for Pound Augsburg" width="84" height="84" decoding="async"><p>Kampfsport-Gym für BJJ, No-Gi, MMA und Kindertraining in Augsburg.</p></div>
       <div><h2>Gym</h2><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Ramsbergstra%C3%9Fe+19+86156+Augsburg" target="_blank" rel="noopener">Ramsbergstraße 19<br>86156 Augsburg</a></p><p class="ft__note">Ab Februar 2027 in der Maximilianstraße</p></div>
       <div><h2>Kurse</h2><ul><li><a href="bjj-gi.html">BJJ Gi</a></li><li><a href="nogi.html">No-Gi</a></li><li><a href="mma.html">MMA</a></li><li><a href="kindertraining.html">Kindertraining</a></li><li><a href="team.html">Team</a></li></ul></div>
       <div><h2>Kontakt</h2><ul><li><a href="index.html#probetraining">Probetraining anfragen</a></li><li><a href="https://www.instagram.com/p4paugsburg/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/P4paugsburg" target="_blank" rel="noopener">Facebook</a></li></ul></div>
@@ -307,6 +299,6 @@
 </footer>
 <div class="sticky" aria-hidden="true"><a class="tp" href="index.html#probetraining" tabindex="-1">2 Probetrainings gratis →</a></div>
 <script>window.P4P_PLAN=[{"tag": 1, "zeit": "18:00", "bis": "19:15", "kurs": "BJJ Gi", "info": ""}, {"tag": 1, "zeit": "19:15", "bis": "20:15", "kurs": "MMA", "info": "Boxing for MMA"}, {"tag": 2, "zeit": "17:00", "bis": "18:00", "kurs": "Kinder", "info": ""}, {"tag": 2, "zeit": "18:00", "bis": "19:00", "kurs": "BJJ Gi", "info": ""}, {"tag": 2, "zeit": "19:00", "bis": "20:00", "kurs": "No-Gi", "info": ""}, {"tag": 3, "zeit": "07:00", "bis": "08:00", "kurs": "Open Mat", "info": "Gi & No-Gi"}, {"tag": 3, "zeit": "18:00", "bis": "19:00", "kurs": "No-Gi", "info": ""}, {"tag": 3, "zeit": "19:00", "bis": "20:00", "kurs": "Open Mat", "info": "freies Training"}, {"tag": 4, "zeit": "17:00", "bis": "18:00", "kurs": "Kinder", "info": ""}, {"tag": 4, "zeit": "18:00", "bis": "19:15", "kurs": "BJJ Gi", "info": ""}, {"tag": 4, "zeit": "19:15", "bis": "20:00", "kurs": "Open Mat", "info": "mit Kettlebell-Workout"}, {"tag": 5, "zeit": "18:00", "bis": "19:00", "kurs": "No-Gi", "info": ""}, {"tag": 5, "zeit": "19:00", "bis": "20:00", "kurs": "MMA", "info": "Shoot Boxing"}, {"tag": 6, "zeit": "11:00", "bis": "12:30", "kurs": "Open Mat", "info": "freies Training"}];</script>
-<script src="assets/js/site.js?v=15" defer></script>
+<script src="assets/js/site.js?v=16" defer></script>
 </body>
 </html>

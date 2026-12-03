@@ -260,3 +260,9 @@ var TAGE_LANG = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Fre
 addEventListener('load', function () {
   [].forEach.call(document.images, function (im) { if (im.decode) im.decode().catch(function () {}); });
 });
+
+/* Hero-Slideshow pausieren, sobald sie aus dem Bild ist (spart Akku und Rechenleistung beim Scrollen) */
+(function () {
+  var h = document.querySelector('.hero'); if (!h || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (e) { h.classList.toggle('hero--off', !e[0].isIntersecting); }).observe(h);
+})();
