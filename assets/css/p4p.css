@@ -685,3 +685,9 @@ a.strip--nogi,a.strip--mma{color:#fff}
 .coach__ph.coach__ph--wide{aspect-ratio:1312/1152}.bardia__ph img{aspect-ratio:1312/1152!important}
 /* kein feiner Strich unter der Leiste */
 .hd{border-bottom:0!important}
+/* PC/Tablet quer: Hero-Text nie unter Leiste oder Logo – auch bei niedrigen Laptop-Bildschirmen */
+@media (min-width:900px){
+.hero__in{padding-top:calc(var(--hd) + 64px)}
+.hero__ph{height:auto;min-height:100svh;align-self:stretch}
+.hero .poster{font-size:clamp(84px,min(13vw,18.5svh),230px)}
+}
