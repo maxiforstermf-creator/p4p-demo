@@ -691,3 +691,4 @@ a.strip--nogi,a.strip--mma{color:#fff}
 .hero__ph{height:auto;min-height:100svh;align-self:stretch}
 .hero .poster{font-size:clamp(84px,min(13vw,18.5svh),230px)}
 }
+@media (min-width:700px) and (max-width:1079px){.coach--lead{margin-bottom:28px}}
