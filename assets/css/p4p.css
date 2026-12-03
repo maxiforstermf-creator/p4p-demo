@@ -813,3 +813,4 @@ a.strip--nogi,a.strip--mma{color:#fff}
 @media (min-width:700px){.wk{margin-bottom:150px!important}}
 @media (min-width:1080px){.wk{margin-bottom:180px!important}}
 @media (min-width:1080px) and (max-width:1279px){.bf{inset:0 30px}}
+.bf>i,.bf>.bf__knot{display:none}
