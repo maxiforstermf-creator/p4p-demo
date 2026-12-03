@@ -739,3 +739,9 @@ a.strip--nogi,a.strip--mma{color:#fff}
 @media (min-width:1080px){.wk{margin-bottom:0}}
 .wk+.team{margin-top:0;padding-top:0}
 .wk__belt{bottom:0}
+/* Oberer Gürtel liegt direkt an der Galerie an */
+.wk,.wk:is(*){margin-top:0}
+@media (min-width:1080px){.wk{margin-top:0}}
+.wk::before,.wk::after{top:0}
+.pics-home{padding-bottom:0!important}
+.pics-home .gal,.pics-home .gal__rows{padding-bottom:0;margin-bottom:0}
