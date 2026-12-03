@@ -825,3 +825,6 @@ a.strip--nogi,a.strip--mma{color:#fff}
 .hd__cta.tp--hd:hover{background:var(--y);transform:rotate(0) translateY(-1px)}
 @media (max-width:430px){.hd__cta.tp--hd{font-size:15px;padding:10px 14px 8px}}
 @media (min-width:1080px){.hd__cta.tp--hd{font-size:19px;padding:12px 20px 10px}}
+/* Anfahrt mit Tram */
+.loc__oe{color:inherit;opacity:.85;font-size:15px;line-height:1.45;margin-top:6px;max-width:42ch}
+.loc__oe b{font-size:inherit!important;font-weight:700;opacity:1}
