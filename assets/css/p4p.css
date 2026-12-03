@@ -699,3 +699,12 @@ a.strip--nogi,a.strip--mma{color:#fff}
 /* Stundenplan: alle Sticker reagieren gleich, auch Open Mat */
 .days .strip{transition:transform .15s}
 .days .strip:hover{transform:rotate(0deg) translateY(-2px)}
+/* PC: Stundenplan ohne Seitenfoto (nach der Galerie nicht noch ein Bild) – Überschrift links, Plan rechts */
+@media (min-width:1080px){
+.wk__ph{display:none}
+.wk__g{grid-template-columns:minmax(0,1fr)}
+.wk__g>div:first-child{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);column-gap:80px;align-items:start}
+.wk__g>div:first-child>*{grid-column:1}
+.wk__g>div:first-child>.days{grid-column:2;grid-row:1/span 3;margin-top:0}
+.wk__g>div:first-child>.legend{align-self:end;max-width:34ch}
+}
