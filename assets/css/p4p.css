@@ -710,3 +710,17 @@ a.strip--nogi,a.strip--mma{color:#fff}
 }
 /* Nichts scrollt mit: keine mitlaufenden Bilder oder Spalten */
 .wk__ph,.bardia__ph,.bk__side{position:static!important;top:auto!important}
+/* Stundenplan klar abgesetzt: eigener heller Block mit Abstand zur Galerie */
+.wk{background:var(--card);margin-top:72px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+@media (min-width:1080px){.wk{margin-top:110px;padding:110px 0 120px}}
+/* BJJ-Schwarzgurt als Trenner über dem Stundenplan */
+.wk{position:relative;border-top:0}
+.wk::before{content:"";position:absolute;left:0;right:0;top:-12px;height:24px;z-index:2;
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.07) 0 1px,transparent 1px 6px),linear-gradient(180deg,#1d1d1b,#0b0b0a 55%,#151513);
+  box-shadow:0 6px 14px -8px rgba(0,0,0,.55)}
+.wk::after{content:"";position:absolute;top:-12px;right:clamp(24px,12vw,220px);width:118px;height:24px;z-index:3;
+  background:linear-gradient(90deg,#b5121b 0 22px,#f4f2ec 22px 30px,#b5121b 30px 38px,#f4f2ec 38px 46px,#b5121b 46px 54px,#f4f2ec 54px 62px,#b5121b 62px 70px,#f4f2ec 70px 78px,#b5121b 78px 100%);
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.12),inset 0 -2px 0 rgba(0,0,0,.25)}
+@media (max-width:699px){.wk::after{width:96px;right:20px;background:linear-gradient(90deg,#b5121b 0 18px,#f4f2ec 18px 25px,#b5121b 25px 32px,#f4f2ec 32px 39px,#b5121b 39px 46px,#f4f2ec 46px 53px,#b5121b 53px 60px,#f4f2ec 60px 67px,#b5121b 67px 100%)}}
+/* Hintergrund wie vorher, damit die weißen BJJ-Sticker sichtbar bleiben – der Gürtel trennt */
+.wk{background:transparent;border-bottom:0}
