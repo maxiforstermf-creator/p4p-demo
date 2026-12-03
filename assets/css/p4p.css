@@ -814,3 +814,9 @@ a.strip--nogi,a.strip--mma{color:#fff}
 @media (min-width:1080px){.wk{margin-bottom:180px!important}}
 @media (min-width:1080px) and (max-width:1279px){.bf{inset:0 30px}}
 .bf>i,.bf>.bf__knot{display:none}
+/* Gruppenfoto jetzt unter der Team-Überschrift */
+.team--in{margin:36px 0 72px;background:none}
+.team--in figure{max-width:none!important;margin:0!important}
+.team--in figure img{border-radius:2px}
+.team--in .tp{left:16px!important;bottom:-22px}
+@media (min-width:1080px){.team--in{margin:48px 0 96px}.team--in .tp{left:28px!important;bottom:-26px}}
