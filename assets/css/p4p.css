@@ -696,3 +696,6 @@ a.strip--nogi,a.strip--mma{color:#fff}
 .hd__cta{background:var(--y);color:var(--ink);border:1.5px solid var(--y);transition:background .2s,border-color .2s,transform .2s}
 .hd__cta:hover{background:#ffd84d;border-color:#ffd84d;color:var(--ink)}
 .hd__cta:focus-visible{outline:2px solid var(--paper);outline-offset:3px}
+/* Stundenplan: alle Sticker reagieren gleich, auch Open Mat */
+.days .strip{transition:transform .15s}
+.days .strip:hover{transform:rotate(0deg) translateY(-2px)}
