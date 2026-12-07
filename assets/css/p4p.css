@@ -883,4 +883,4 @@ img{filter:grayscale(1)}
 .strip.strip--mma{background:#2b2b2b;color:#fff}
 .strip.strip--kids{background:#cfcfcf;color:#111}
 /* Startseite: „for“ in derselben Blockschrift wie POUND, wie im Logo */
-.poster .for{font:inherit;font-size:.56em;letter-spacing:.03em;display:inline-block}
+.poster .for{font:inherit;font-size:.56em;letter-spacing:.03em;display:block;line-height:1;margin:.04em 0 .02em}
