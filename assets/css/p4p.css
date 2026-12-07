@@ -4,7 +4,7 @@
 @font-face{font-family:Serif;src:url(../fonts/instrument-serif-latin-400-italic.woff2) format('woff2');font-style:italic;font-display:swap}
 @font-face{font-family:Marker;src:url(../fonts/permanent-marker-latin-400-normal.woff2) format('woff2');font-display:swap}
 
-:root{--ink:#0b0b0a;--ink2:#161614;--paper:#f2efe6;--bg:#efede7;--card:#fbfaf7;--soft:#5d5b56;--grey:#8f8c85;--y:#f6c93a;--y2:#c79a00;--red:#e4472f;--blue:#5aa6dc;--line:#d6d3ca;--dline:rgba(242,239,230,.15);--pad:18px;--hd:64px}
+:root{--ink:#0b0b0a;--ink2:#161614;--paper:#f2efe6;--bg:#efede7;--card:#fbfaf7;--soft:#5d5b56;--grey:#8f8c85;--y:#f6c93a;--y2:#c79a00;--red:#e4472f;--blue:#5aa6dc;--line:#d6d3ca;--dline:rgba(244,244,244,.15);--pad:18px;--hd:64px}
 *,*::before,*::after{box-sizing:border-box}
 *{margin:0;padding:0}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--hd) + 12px)}
@@ -483,7 +483,7 @@ a.strip--nogi,a.strip--mma{color:#fff}
 .loc__txt .kick{color:var(--y)}
 .loc__txt b{font-size:18px;font-weight:700;line-height:1.3}
 .loc__txt a{color:var(--paper);font-weight:700;text-decoration:none;justify-self:start;border-bottom:2px solid var(--y);margin-top:4px;padding:6px 0 2px}
-.loc__txt small{color:rgba(242,239,230,.75);font-size:13px;margin-top:4px}
+.loc__txt small{color:rgba(244,244,244,.75);font-size:13px;margin-top:4px}
 @media (min-width:700px){
 .loc{margin:72px 0 0}
 .loc img{aspect-ratio:2.163}
@@ -719,9 +719,9 @@ a.strip--nogi,a.strip--mma{color:#fff}
   background:repeating-linear-gradient(0deg,rgba(255,255,255,.07) 0 1px,transparent 1px 6px),linear-gradient(180deg,#1d1d1b,#0b0b0a 55%,#151513);
   box-shadow:0 6px 14px -8px rgba(0,0,0,.55)}
 .wk::after{content:"";position:absolute;top:-12px;right:clamp(24px,12vw,220px);width:118px;height:24px;z-index:3;
-  background:linear-gradient(90deg,#b5121b 0 22px,#f4f2ec 22px 30px,#b5121b 30px 38px,#f4f2ec 38px 46px,#b5121b 46px 54px,#f4f2ec 54px 62px,#b5121b 62px 70px,#f4f2ec 70px 78px,#b5121b 78px 100%);
+  background:linear-gradient(90deg,#2b2b2b 0 22px,#f4f4f4 22px 30px,#2b2b2b 30px 38px,#f4f4f4 38px 46px,#2b2b2b 46px 54px,#f4f4f4 54px 62px,#2b2b2b 62px 70px,#f4f4f4 70px 78px,#2b2b2b 78px 100%);
   box-shadow:inset 0 2px 0 rgba(255,255,255,.12),inset 0 -2px 0 rgba(0,0,0,.25)}
-@media (max-width:699px){.wk::after{width:96px;right:20px;background:linear-gradient(90deg,#b5121b 0 18px,#f4f2ec 18px 25px,#b5121b 25px 32px,#f4f2ec 32px 39px,#b5121b 39px 46px,#f4f2ec 46px 53px,#b5121b 53px 60px,#f4f2ec 60px 67px,#b5121b 67px 100%)}}
+@media (max-width:699px){.wk::after{width:96px;right:20px;background:linear-gradient(90deg,#2b2b2b 0 18px,#f4f4f4 18px 25px,#2b2b2b 25px 32px,#f4f4f4 32px 39px,#2b2b2b 39px 46px,#f4f4f4 46px 53px,#2b2b2b 53px 60px,#f4f4f4 60px 67px,#2b2b2b 67px 100%)}}
 /* Hintergrund wie vorher, damit die weißen BJJ-Sticker sichtbar bleiben – der Gürtel trennt */
 .wk{background:transparent;border-bottom:0}
 /* Gürtel auch unter dem Stundenplan – eigener Abschnitt */
@@ -731,9 +731,9 @@ a.strip--nogi,a.strip--mma{color:#fff}
   background:repeating-linear-gradient(0deg,rgba(255,255,255,.07) 0 1px,transparent 1px 6px),linear-gradient(180deg,#1d1d1b,#0b0b0a 55%,#151513);
   box-shadow:0 6px 14px -8px rgba(0,0,0,.55)}
 .wk__belt::after{content:"";position:absolute;top:0;bottom:0;right:clamp(24px,12vw,220px);width:118px;
-  background:linear-gradient(90deg,#b5121b 0 22px,#f4f2ec 22px 30px,#b5121b 30px 38px,#f4f2ec 38px 46px,#b5121b 46px 54px,#f4f2ec 54px 62px,#b5121b 62px 70px,#f4f2ec 70px 78px,#b5121b 78px 100%);
+  background:linear-gradient(90deg,#2b2b2b 0 22px,#f4f4f4 22px 30px,#2b2b2b 30px 38px,#f4f4f4 38px 46px,#2b2b2b 46px 54px,#f4f4f4 54px 62px,#2b2b2b 62px 70px,#f4f4f4 70px 78px,#2b2b2b 78px 100%);
   box-shadow:inset 0 2px 0 rgba(255,255,255,.12),inset 0 -2px 0 rgba(0,0,0,.25)}
-@media (max-width:699px){.wk__belt::after{width:96px;right:20px;background:linear-gradient(90deg,#b5121b 0 18px,#f4f2ec 18px 25px,#b5121b 25px 32px,#f4f2ec 32px 39px,#b5121b 39px 46px,#f4f2ec 46px 53px,#b5121b 53px 60px,#f4f2ec 60px 67px,#b5121b 67px 100%)}}
+@media (max-width:699px){.wk__belt::after{width:96px;right:20px;background:linear-gradient(90deg,#2b2b2b 0 18px,#f4f4f4 18px 25px,#2b2b2b 25px 32px,#f4f4f4 32px 39px,#2b2b2b 39px 46px,#f4f4f4 46px 53px,#2b2b2b 53px 60px,#f4f4f4 60px 67px,#2b2b2b 67px 100%)}}
 /* Unterer Gürtel liegt direkt auf dem Teamfoto auf */
 .wk,.wk+.team{margin-bottom:0}
 @media (min-width:1080px){.wk{margin-bottom:0}}
@@ -853,3 +853,32 @@ a.strip--nogi,a.strip--mma{color:#fff}
 @media (max-width:899px){.crewpol figcaption{font-size:clamp(13px,4vw,19px);white-space:nowrap}}
 @media (max-width:899px){.ph__img--desk{display:none}.ph:has(.ph__img--desk) .ph__txt{padding-bottom:56px}}
 @media (max-width:374px){.cta .tp{white-space:normal;max-width:100%;line-height:1.15;text-align:center}}
+
+/* ===== Schwarz-Weiß (Wunsch Bardia, 07.12.2026) – zum Zurückstellen diesen Block löschen ===== */
+:root{--y:#ffffff;--y2:#111;--red:#2b2b2b;--blue:#cfcfcf;--paper:#f4f4f4;--bg:#efefef;--card:#fff;--soft:#565656;--grey:#8c8c8c;--line:#d5d5d5}
+img{filter:grayscale(1)}
+/* Gelb gefüllte Flächen: auf hell schwarz, auf dunkel weiß */
+.tp,.strip--open,.slot-btn[aria-pressed=true],.legal .btn,.skip,.loc__new,.rv__score>b{background:var(--ink);color:#fff}
+.dark .tp,.menu .tp,.hd .tp,.ft .tp,.dark .loc__new,.dark .rv__score>b{background:#fff;color:var(--ink)}
+.tp--w{background:#fff;color:var(--ink)}
+.tp--k{background:var(--ink);color:#fff}
+.dark .tp--k{background:#fff;color:var(--ink)}
+.strip--open{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.strip--kids{color:#111}.strip--kids small{color:#333}
+.strip--mma small{color:#d9d9d9}
+.lnk,.add-msg,.loc__txt a{border-color:var(--ink)}
+.dark .lnk,.dark .loc__txt a{border-color:#fff}
+.h2 u::after{background:#d2d2d2}
+.dark .h2 u::after{background:rgba(255,255,255,.28)}
+.ph--light .poster em{background:linear-gradient(transparent 58%,#d2d2d2 58% 88%,transparent 88%)}
+.ku__d,.day.is-today .day__n::after,.gal__hint,.steps li::before,.ku__go,.fq summary::after,.rv__s{color:#111}
+.dark .ku__d,.dark .rv__s,.dark .fq summary::after{color:#fff}
+.parents__g li{border-left-color:var(--ink)}
+.hd{border-bottom-color:rgba(255,255,255,.14)}
+.hd__cta:hover{background:#e6e6e6;border-color:#e6e6e6}
+.tl::before{background:linear-gradient(#fff,rgba(255,255,255,.25))}
+.rv__c figure::before,.door__ph::before,.crewpol::before{background:rgba(255,255,255,.88)}
+:focus-visible{outline-color:var(--ink)}
+.dark :focus-visible,.menu :focus-visible,.hd :focus-visible{outline-color:#fff}
+.strip.strip--mma{background:#2b2b2b;color:#fff}
+.strip.strip--kids{background:#cfcfcf;color:#111}
