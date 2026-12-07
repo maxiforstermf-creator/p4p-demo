@@ -852,3 +852,4 @@ a.strip--nogi,a.strip--mma{color:#fff}
 @media (min-width:900px){.crewpol{margin:36px auto 60px;padding:14px 14px 0}.crewpol figcaption{font-size:24px;padding:20px 12px 24px}}
 @media (max-width:899px){.crewpol figcaption{font-size:clamp(13px,4vw,19px);white-space:nowrap}}
 @media (max-width:899px){.ph__img--desk{display:none}.ph:has(.ph__img--desk) .ph__txt{padding-bottom:56px}}
+@media (max-width:374px){.cta .tp{white-space:normal;max-width:100%;line-height:1.15;text-align:center}}
