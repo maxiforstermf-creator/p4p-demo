@@ -81,6 +81,20 @@ var TAGE_LANG = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Fre
   addEventListener('resize', function () { if (innerWidth >= 1080) set(false); });
 })();
 
+/* ---------- Logo oben links: auf der Startseite sanft nach ganz oben statt neu laden ---------- */
+(function () {
+  var brand = document.querySelector('.brand'); if (!brand || !document.getElementById('h-hero')) return;
+  brand.addEventListener('click', function (e) {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) return;
+    e.preventDefault();
+    var burger = document.querySelector('.burger');
+    if (burger && burger.getAttribute('aria-expanded') === 'true') burger.click();
+    var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    scrollTo({ top: 0, behavior: still ? 'auto' : 'smooth' });
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  });
+})();
+
 /* ---------- Probetraining buchen ---------- */
 (function () {
   var form = document.getElementById('booking'); if (!form || !window.P4P_PLAN) return;
