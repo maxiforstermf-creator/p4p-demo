@@ -892,12 +892,7 @@ img{filter:grayscale(1)}
 #h-hero.poster .for{font:300 1em/.98 Wordmark,Archivo,sans-serif;letter-spacing:.06em;display:block;margin:0}
 @media (min-width:1080px){#h-hero.poster{font-size:clamp(84px,7.2vw,118px)}}
 
-/* Unterseiten: Hero-Bild im Oktagon (Käfig-Form) mit feiner weißer Linie – 09.12.2026 */
-.ph__img{position:relative;padding:12px}
-.ph__img picture{position:relative;z-index:1;display:block}
-.ph__img img{clip-path:polygon(29.3% 0,70.7% 0,100% 21%,100% 79%,70.7% 100%,29.3% 100%,0 79%,0 21%)}
-.ph__img::before{content:"";position:absolute;inset:0;background:#f2f2f2;pointer-events:none;
-clip-path:polygon(29.3% 0,70.7% 0,100% 21%,100% 79%,70.7% 100%,29.3% 100%,0 79%,0 21%,1.2px 21.3%,1.2px 78.7%,29.6% calc(100% - 1.2px),70.4% calc(100% - 1.2px),calc(100% - 1.2px) 78.7%,calc(100% - 1.2px) 21.3%,70.4% 1.2px,29.6% 1.2px,1.2px 21.3%,0 21%)}
-@media (max-width:1079px){.ph__img{margin:0 var(--pad) 28px;padding:9px}}
-.ph--light .ph__img::before{background:#111}
-@media (min-width:1080px){.ph__img{margin-bottom:44px}}
+/* MMA: Hero-Bild im Oktagon-Käfig (regelmäßiges Achteck, Zaun, Pfosten, P4P-Branding) – 09.12.2026 */
+.ph__img--cage{position:relative;padding:3.80%}.ph__img--cage::before{content:none!important}.ph__img--cage picture{position:relative;z-index:1;display:block}.ph__img--cage img{aspect-ratio:1/1!important;clip-path:polygon(29.29% 0.00%,70.71% 0.00%,100.00% 29.29%,100.00% 70.71%,70.71% 100.00%,29.29% 100.00%,0.00% 70.71%,0.00% 29.29%);max-height:none!important}.ph__img--cage .cage{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;overflow:visible}.ph__img--cage .cage--m{display:none}@media (max-width:1079px){.ph__img--cage{padding:5.00%}.ph__img--cage .cage--d{display:none}.ph__img--cage .cage--m{display:block}}
+@media (max-width:1079px){.ph__img--cage{margin:0 var(--pad) 28px}}
+@media (min-width:1080px){.ph__img--cage{margin-bottom:44px}}

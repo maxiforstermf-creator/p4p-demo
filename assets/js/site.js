@@ -280,3 +280,6 @@ addEventListener('load', function () {
   var h = document.querySelector('.hero'); if (!h || !('IntersectionObserver' in window)) return;
   new IntersectionObserver(function (e) { h.classList.toggle('hero--off', !e[0].isIntersecting); }).observe(h);
 })();
+
+/* ---------- MMA-Käfig: Schriftzug im Zaun passend einpassen ---------- */
+(function(){function fit(){document.querySelectorAll('.cage__t').forEach(function(t){var a=+t.getAttribute('data-avail');t.removeAttribute('textLength');var f=+t.getAttribute('font-size');for(var n=0;n<12&&t.getComputedTextLength()>a;n++){f*=0.95;t.setAttribute('font-size',f.toFixed(1));t.setAttribute('letter-spacing',(f*0.14).toFixed(1));}});}if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);fit();})();
