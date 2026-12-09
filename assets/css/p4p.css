@@ -896,3 +896,10 @@ img{filter:grayscale(1)}
 .ph__img--cage{position:relative;padding:3.80%}.ph__img--cage::before{content:none!important}.ph__img--cage picture{position:relative;z-index:1;display:block}.ph__img--cage img{aspect-ratio:1/1!important;clip-path:polygon(29.29% 0.00%,70.71% 0.00%,100.00% 29.29%,100.00% 70.71%,70.71% 100.00%,29.29% 100.00%,0.00% 70.71%,0.00% 29.29%);max-height:none!important}.ph__img--cage .cage{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;overflow:visible}.ph__img--cage .cage--m{display:none}@media (max-width:1079px){.ph__img--cage{padding:5.00%}.ph__img--cage .cage--d{display:none}.ph__img--cage .cage--m{display:block}}
 @media (max-width:1079px){.ph__img--cage{margin:0 var(--pad) 28px}}
 @media (min-width:1080px){.ph__img--cage{margin-bottom:44px}}
+
+/* BJJ Gi + Kinder: Hero-Bild als Gi-Aufnäher mit Gürtelende (Rangbalken, 4 Tape-Streifen) – 09.12.2026 */
+.ph__img--patch img,.ph__img--flat img{aspect-ratio:4/5!important;max-height:none!important}
+.ph__img--patch{position:relative}.ph__img--patch picture{display:block;padding:3.75%}.ph__img--patch img{border-radius:10px}.ph__img--patch .frame{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}@media (max-width:1079px){.ph__img--patch{margin:0 var(--pad) 36px}}@media (min-width:1080px){.ph__img--patch{margin-bottom:36px}}
+/* No-Gi: Rashguard-Look mit Flatlock-Naht und Ranked-Streifen – 09.12.2026 */
+.ph__img--flat{position:relative}.ph__img--flat .frame{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}.ph__img--flat img{clip-path:polygon(0 0,100% 0,100% 80.0%,74.0% 100%,0 100%)}@media (max-width:1079px){.ph__img--flat{margin:0 var(--pad) 36px}}
+@media (min-width:1080px){.ph__img--flat{margin-bottom:36px}}
