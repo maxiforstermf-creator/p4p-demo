@@ -1,6 +1,8 @@
 /* P4P Augsburg – Design „Plakat & Matte“ (Mix aus Fight Night + Auf der Matte) */
 @font-face{font-family:Archivo;src:url(../fonts/archivo-latin-wdth-normal.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 @font-face{font-family:Archivo;src:url(../fonts/archivo-latin-ext-wdth-normal.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-024F,U+0259,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Wordmark;src:url(../fonts/montserrat-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Wordmark;src:url(../fonts/montserrat-latin-ext-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF}
 @font-face{font-family:Serif;src:url(../fonts/instrument-serif-latin-400-italic.woff2) format('woff2');font-style:italic;font-display:swap}
 @font-face{font-family:Marker;src:url(../fonts/permanent-marker-latin-400-normal.woff2) format('woff2');font-display:swap}
 
@@ -884,3 +886,8 @@ img{filter:grayscale(1)}
 .strip.strip--kids{background:#cfcfcf;color:#111}
 /* Startseite: „for“ in derselben Blockschrift wie POUND, wie im Logo */
 .poster .for{font:inherit;font-size:.56em;letter-spacing:.03em;display:block;line-height:1;margin:.04em 0 .02em}
+
+/* Schriftzug wie Bardias Logo (09.12.2026): POUND fett, FOR dünn, gesperrt, geometrische Blockschrift */
+#h-hero.poster{font:700 clamp(54px,15.5vw,96px)/.98 Wordmark,Archivo,sans-serif;letter-spacing:.06em;font-stretch:normal;text-transform:uppercase;margin-left:-.04em}
+#h-hero.poster .for{font:300 1em/.98 Wordmark,Archivo,sans-serif;letter-spacing:.06em;display:block;margin:0}
+@media (min-width:1080px){#h-hero.poster{font-size:clamp(84px,7.2vw,118px)}}
