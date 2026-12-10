@@ -973,3 +973,4 @@ h1 *::before,h1 *::after,h2 u::after,h1 u::after{display:none!important}
 /* Handy-Menü: große, gut tippbare Einträge */
 .menu nav a{font-size:var(--f2)!important;font-weight:700!important;letter-spacing:0!important;padding:16px 0!important;line-height:1.1!important}
 .menu__foot p{font-size:var(--f4)!important}
+.tl--grad{margin-bottom:18px}
