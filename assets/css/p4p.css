@@ -970,3 +970,6 @@ h1 *,h2 *{background:none!important;box-shadow:none!important;text-shadow:none!i
 h1 *::before,h1 *::after,h2 u::after,h1 u::after{display:none!important}
 .loc__new{background:none!important;color:inherit!important;padding:0!important;opacity:.75}
 .loc__new b{color:inherit!important;font-size:inherit!important}
+/* Handy-Menü: große, gut tippbare Einträge */
+.menu nav a{font-size:var(--f2)!important;font-weight:700!important;letter-spacing:0!important;padding:16px 0!important;line-height:1.1!important}
+.menu__foot p{font-size:var(--f4)!important}
