@@ -903,3 +903,70 @@ img{filter:grayscale(1)}
 /* No-Gi: Rashguard-Look mit Flatlock-Naht und Ranked-Streifen – 09.12.2026 */
 .ph__img--flat{position:relative}.ph__img--flat .frame{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}.ph__img--flat img{clip-path:polygon(0 0,100% 0,100% 80.0%,74.0% 100%,0 100%)}@media (max-width:1079px){.ph__img--flat{margin:0 var(--pad) 36px}}
 @media (min-width:1080px){.ph__img--flat{margin-bottom:36px}}
+
+/* ===================================================================================
+   MINIMAL (Wunsch Bardia, 10.12.2026): eine Schrift, fünf Größen, keine Deko-Stile
+   Schrift: Montserrat (= Schriftzug im Logo). Größen: f1 Seitentitel · f2 Abschnitt ·
+   f3 Zwischentitel · f4 Fließtext · f5 Kleingedrucktes/Labels
+   =================================================================================== */
+:root{--f1:clamp(40px,7.2vw,84px);--f2:clamp(28px,3.6vw,44px);--f3:clamp(18px,1.7vw,22px);--f4:16px;--f5:13px}
+body,body *{font-family:Wordmark,"Helvetica Neue",Arial,sans-serif!important;font-style:normal!important;font-stretch:100%!important}
+body{font-size:var(--f4)}
+/* Titel */
+h1,h1.poster,.ph h1{font-size:var(--f1)!important;font-weight:700!important;line-height:1.02!important;letter-spacing:-.01em!important}
+#h-hero.poster{font-size:var(--f1)!important;letter-spacing:.06em!important}
+#h-hero .for{font-weight:300!important}
+h2,h2.h2,h2.poster{font-size:var(--f2)!important;font-weight:700!important;line-height:1.1!important;letter-spacing:-.01em!important}
+h1 em,h2 em,h3 em,h1 i,h2 i{font:inherit!important;font-size:1em!important;margin:0!important}
+.h2 u,u{text-decoration:none!important}.h2 u::after,.h2 u::before{display:none!important}
+h3,h3.ku__n,h3.coach__n,.day__n,abbr,.step b,dt,.loc__txt b{font-size:var(--f3)!important;font-weight:700!important;line-height:1.2!important;letter-spacing:0!important}
+.coach--lead .coach__n{font-size:var(--f2)!important}
+.rv__score>b,.stats b,.team b{font-size:var(--f2)!important;font-weight:700!important;line-height:1!important}
+/* Fließtext */
+p,li,dd,blockquote,.p,.ku__t,.coach__t,.rv__c p,.fq__a,label,input,textarea,select,summary,button,.lnk,a{font-size:var(--f4)!important;line-height:1.55}
+p,.p,.ku__t,.coach__t,dd,.rv__c p{font-weight:400!important}
+summary{font-weight:600!important}
+/* Klein */
+.kick,.coach__r,.nav a,.hd a:not(.brand),time,small,.legend,.fine,.hint,.lnk,.ft *,.crumbs,.crumbs *,nav[aria-label] a,.rv__s,.err,.form-status,.opt,.slot-btn small,.gal__hint,.ft__note,.loc__new{font-size:var(--f5)!important}
+.kick,.coach__r,.nav a,.lnk{letter-spacing:.08em!important;font-weight:600!important}
+.rv__c b,.rv__c span{font-size:var(--f5)!important}
+/* Knöpfe: schlicht statt Klebeband */
+.tp,.tp--w,.tp--k,.tp--hd,button.tp,a.tp{transform:none!important;clip-path:none!important;background-image:none!important;border-radius:0!important;
+  font-size:var(--f5)!important;font-weight:700!important;letter-spacing:.08em!important;text-transform:uppercase!important;line-height:1!important;padding:15px 22px!important;box-shadow:none!important;rotate:0deg!important}
+.tp:hover,button.tp:hover,.tp--hd:hover{transform:none!important;opacity:.85}
+.tp::before,.tp::after{display:none!important}
+.tp--note{display:none!important}
+.tp--hd{padding:12px 16px!important}
+.ku__go{font-size:var(--f3)!important}
+/* Stundenplan: flache Kacheln statt Tape, kein Gürtelrahmen */
+.strip{transform:none!important;clip-path:none!important;rotate:0deg!important;border-radius:2px!important;box-shadow:none!important;background-image:none!important;font-size:var(--f5)!important}
+.strip::before,.strip::after{display:none!important}
+.strip time,.strip span,.strip b{font-size:var(--f5)!important}
+.bf{display:none!important}
+.wk{margin:72px 0!important;padding:0!important}
+@media (min-width:1080px){.wk{margin:110px 0!important}}
+/* Fotos gerade statt schräg/Polaroid */
+.door__ph,.crew__ph,.pol,.loc .door__ph{transform:none!important;rotate:0deg!important}
+.rv__c{transform:none!important;rotate:0deg!important}.rv__c::before,.rv__c::after{display:none!important}
+body *::before,body *::after{font-family:Wordmark,"Helvetica Neue",Arial,sans-serif!important;font-style:normal!important}
+h1.poster:not(#h-hero),h2.poster{text-transform:none!important}
+.rv__c figure{transform:none!important;box-shadow:none!important}.rv__c figure::before{display:none!important}
+.rv__c blockquote p{font-size:var(--f4)!important;line-height:1.55!important}
+.loc__new{transform:none!important;rotate:0deg!important}
+.door{display:none!important}
+/* Mehr Übersicht: Lerninhalte nur als Stichworte */
+.learn dd{display:none!important}
+.learn dl>div{padding:14px 0!important}
+.crewpol{transform:none!important;box-shadow:none!important;padding:0!important;background:none!important}
+.crewpol::before,.crewpol::after{display:none!important}
+.crewpol figcaption{font-size:var(--f5)!important;padding:10px 0 0!important;text-align:left!important;white-space:normal!important}
+.parents__g b,.steps b,.step b{font-size:var(--f3)!important;font-weight:700!important}
+.parents__g span,.steps span{font-size:var(--f4)!important;font-weight:400!important}
+.ku__go{font-size:var(--f3)!important;font-weight:400!important}
+.opts span,.opt span,.slots b{font-size:var(--f5)!important;font-weight:700!important}
+legend,fieldset legend,.tl b,.timeline b{font-size:var(--f5)!important}
+time{font-weight:700!important}small{font-weight:400!important}
+h1 *,h2 *{background:none!important;box-shadow:none!important;text-shadow:none!important}
+h1 *::before,h1 *::after,h2 u::after,h1 u::after{display:none!important}
+.loc__new{background:none!important;color:inherit!important;padding:0!important;opacity:.75}
+.loc__new b{color:inherit!important;font-size:inherit!important}
