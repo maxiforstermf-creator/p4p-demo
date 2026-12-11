@@ -987,3 +987,14 @@ h1 *::before,h1 *::after,h2 u::after,h1 u::after{display:none!important}
 @media (max-width:899px){.locw .loc__txt{padding:16px var(--pad) 0!important}}
 .ku{align-items:center!important}.ku__txt{align-self:center}
 @media (min-width:900px){.ku{grid-template-columns:200px minmax(0,1fr) 60px!important}}
+/* Handy: Startbild = genau ein Bildschirm, Inhalt mittig statt unten gequetscht */
+@media (max-width:899px){
+ .hero{min-height:100svh!important;grid-template-rows:1fr!important;align-items:center}
+ .hero__ph{inset:0!important;height:100%!important}
+ .hero__ph::after{background:linear-gradient(180deg,rgba(11,11,10,.45) 0%,rgba(11,11,10,.6) 45%,rgba(11,11,10,.85) 100%)!important}
+ .hero__in{grid-row:1!important;align-self:center!important;padding:calc(var(--hd) + 20px) var(--pad) 28px!important;text-align:center}
+ .hero__in .kick{justify-content:center}
+ .hero .poster{font-size:clamp(60px,min(22vw,13svh),110px)!important}
+ .hero .row{justify-content:center;flex-wrap:wrap;gap:14px 24px}
+}
+@media (max-width:899px){#h-hero.poster{font-size:clamp(46px,min(16vw,9svh),72px)!important}}
