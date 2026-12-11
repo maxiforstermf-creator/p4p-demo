@@ -1003,3 +1003,10 @@ h1 *::before,h1 *::after,h2 u::after,h1 u::after{display:none!important}
  .hero{min-height:100lvh!important}
  .hero__in{padding-bottom:calc(28px + 100lvh - 100svh)!important}
 }
+/* Bereich unter der Safari-Leiste dunkel statt hell (Seitenhintergrund) */
+html{background:#0b0b0a}
+body{background:var(--bg)}
+@media (max-width:899px){
+ .hero{min-height:calc(100lvh + env(safe-area-inset-bottom,0px) + 40px)!important}
+ .hero__in{padding-bottom:calc(28px + 100lvh - 100svh + env(safe-area-inset-bottom,0px) + 40px)!important}
+}
