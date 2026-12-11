@@ -979,3 +979,9 @@ h1 *::before,h1 *::after,h2 u::after,h1 u::after{display:none!important}
 .team--in figure img[src*="gym-team"]{width:100%!important;height:100%!important;object-fit:cover;object-position:50% 50%!important}
 .team--in figure:has(img[src*="gym-team"]) picture{display:block;height:auto!important;aspect-ratio:auto!important}
 .team--in figure img[src*="gym-team"]{aspect-ratio:930/473!important;height:auto!important;display:block}
+.gal figure:has(img[src*="kidsn"]){max-height:none}
+/* Gym-Gruppenfoto bei "So findest du uns": immer komplett, Text darunter statt darüber */
+.locw .loc img{aspect-ratio:1179/540!important;object-position:50% 50%}
+@media (max-width:899px){.locw .loc::after{display:none}.locw .loc__txt{position:static;padding:16px 0 0;color:var(--ink)}.locw .loc__txt b{color:var(--ink)}.locw .loc__txt a{color:var(--ink);border-color:var(--ink)}.locw .loc__txt small,.locw .loc__new{color:var(--soft)!important}}
+@media (max-width:899px){.locw .loc{background:none!important}}
+@media (max-width:899px){.locw .loc__txt{padding:16px var(--pad) 0!important}}
